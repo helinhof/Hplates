@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Hplates
+## Notes: Lightweight restyle of default nameplates with your own debuffs and cast bars. Uses awesome_wotlk when present.
+## Version: 2.2
+## SavedVariables: HplatesDB
+
+Hplates.lua
+Locales.lua
+Options.lua
